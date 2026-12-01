@@ -1,6 +1,6 @@
 # onix_bot
 
-<img width="800" height="500" alt="onix" src="https://github.com/user-attachments/assets/0741c4d8-387a-47d7-82b4-c05b4a35a24f" />
+<img width="360" height="360" alt="onix" src="https://github.com/user-attachments/assets/0741c4d8-387a-47d7-82b4-c05b4a35a24f" />
 
 
 [![GitHub stars](https://img.shields.io/github/stars/Iankulani/wren_bot?style=for-the-badge&logo=github)](https://github.com/Iankulani/wren_bot/stargazers)
